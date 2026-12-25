@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+x64/
+.vs/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.obj
+*.exe
+*.exp
+*.ipdb
+*.iobj
+*.log
